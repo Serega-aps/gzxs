@@ -8,7 +8,7 @@
       "id": "258c4dcb-5b9e-4e4e-bdc6-fe664eaf4e9a",
       "flow": "",
       "security": "reality",
-      "sni": "ok.ru",
+      "sni": "vk.ru",
       "fingerprint": "firefox",
       "publicKey": "tdvBkXvjqkA_Sq5oxAB7EZDRz1qVtQqJm2DoUlSP9XQ",
       "shortId": "26505150",
@@ -16,7 +16,7 @@
       "network": "xhttp",
       "mode": "stream-up",
       "path": "/",
-      "host": "ok.ru"
+      "host": "vk.ru"
     },
     {
       "address": "48.103.188.158",
@@ -24,7 +24,7 @@
       "id": "258c4dcb-5b9e-4e4e-bdc6-fe664eaf4e9a",
       "flow": "",
       "security": "reality",
-      "sni": "ok.ru",
+      "sni": "vk.ru",
       "fingerprint": "firefox",
       "publicKey": "tdvBkXvjqkA_Sq5oxAB7EZDRz1qVtQqJm2DoUlSP9XQ",
       "shortId": "26505150",
@@ -32,7 +32,7 @@
       "network": "xhttp",
       "mode": "stream-up",
       "path": "/",
-      "host": "ok.ru"
+      "host": "vk.ru"
     }
   ]
 }
