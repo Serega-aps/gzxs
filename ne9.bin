@@ -1,0 +1,38 @@
+{
+  "enabled": false,
+  "localPort": 10808,
+  "servers": [
+    {
+      "address": "48.103.188.158",
+      "port": 443,
+      "id": "258c4dcb-5b9e-4e4e-bdc6-fe664eaf4e9a",
+      "flow": "",
+      "security": "reality",
+      "sni": "eh.vk.ru",
+      "fingerprint": "firefox",
+      "publicKey": "tdvBkXvjqkA_Sq5oxAB7EZDRz1qVtQqJm2DoUlSP9XQ",
+      "shortId": "26505150",
+      "spiderX": "/8b098acb822d601",
+      "network": "xhttp",
+      "mode": "stream-up",
+      "path": "/",
+      "host": "eh.vk.ru"
+    },
+    {
+      "address": "48.103.188.158",
+      "port": 443,
+      "id": "258c4dcb-5b9e-4e4e-bdc6-fe664eaf4e9a",
+      "flow": "",
+      "security": "reality",
+      "sni": "eh.vk.ru",
+      "fingerprint": "firefox",
+      "publicKey": "tdvBkXvjqkA_Sq5oxAB7EZDRz1qVtQqJm2DoUlSP9XQ",
+      "shortId": "26505150",
+      "spiderX": "/8b098acb822d601",
+      "network": "xhttp",
+      "mode": "stream-up",
+      "path": "/",
+      "host": "eh.vk.ru"
+    }
+  ]
+}
