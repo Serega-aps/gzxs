@@ -3,7 +3,7 @@
   "localPort": 10808,
   "servers": [
     {
-      "address": "48.103.188.166",
+      "address": "45.15.171.206",
       "port": 443,
       "id": "258c4dcb-5b9e-4e4e-bdc6-fe664eaf4e9a",
       "flow": "",
@@ -19,7 +19,7 @@
       "host": "max.ru"
     },
     {
-      "address": "48.103.188.166",
+      "address": "45.15.171.206",
       "port": 443,
       "id": "258c4dcb-5b9e-4e4e-bdc6-fe664eaf4e9a",
       "flow": "",
