@@ -1,10 +1,10 @@
 {
-  "enabled": false,
+  "enabled": true,
   "localPort": 10808,
   "servers": [
     {
       "remark": "1",
-      "address": "83.141.84.203",
+      "address": "94.228.170.103",
       "port": 443,
       "id": "258c4dcb-5b9e-4e4e-bdc6-fe664eaf4e9a",
       "flow": "xtls-rprx-vision",
@@ -18,7 +18,7 @@
     },
     {
       "remark": "2",
-      "address": "83.141.84.203",
+      "address": "94.228.170.103",
       "port": 443,
       "id": "258c4dcb-5b9e-4e4e-bdc6-fe664eaf4e9a",
       "flow": "xtls-rprx-vision",
